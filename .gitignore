@@ -1,0 +1,6 @@
+# 排除打包文件
+*.skill
+
+# 排除测试报告
+tech-news/reports/
+finance-news/reports/
